@@ -1,1 +1,1 @@
-# Joyer-a-Kiss
+# Joyería Kriss
